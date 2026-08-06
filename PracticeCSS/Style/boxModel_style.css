@@ -1,0 +1,42 @@
+div{
+    height: 200px;
+    width: 500px;
+
+    /* border-width: 10px;
+    border-style: solid;
+    border-color: black; */
+
+    /* Border Shorthand: width | style | color */
+    border: 5px solid blue;
+    border-left: 5px dashed red;
+    border-right: 5px dashed red;
+
+    /* border-radius: 10px 100px /120px; */
+    border-radius: 20px;
+
+    padding-top: 25px;
+    padding-left: 15px;
+    margin: 10px 15px;
+    
+}
+
+h1{
+    height: 50px;
+    width: 250px;
+    border-width: 5px;
+    border-style: dotted;
+    border-color: gold;
+    border-radius: 100px 100px 100px 100px; 
+    padding: 10px 20px 10px 20px;
+}
+
+button{
+    background-color: gold;
+    font-weight: bold;
+    height: 50px;
+    width: 150px;
+    border: 3px solid black;
+    border-radius:20px 5px;
+    padding: 10px 15px;
+    margin-top: 10px;
+}

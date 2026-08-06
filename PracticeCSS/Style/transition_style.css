@@ -1,0 +1,31 @@
+#transition{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    margin: 0 auto;
+    margin-top: 10px;
+    border-radius: 50%;
+
+    /* transition-property: margin-top;
+    transition-duration: 2s;
+    transition-timing-function: ease-in;
+    transition-delay: 0.2s; */
+
+    /* transition Shorthand */
+    transition: margin-top 2s steps(8,end) 0.2s;
+}
+
+#transition:hover{
+    margin-top: 400px;
+    background-color: transparent;
+    box-shadow: inset 0px -25px 0px 0px white;
+    /* border-radius: 50px 15px;    */
+}
+
+.bg{
+    background-color: skyblue;
+}
+
+.bg:hover{
+    background-color: black;
+}

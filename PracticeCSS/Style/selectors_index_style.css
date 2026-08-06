@@ -1,0 +1,102 @@
+/* Universal Selector */
+*{
+    font-family: "Courier New";
+}
+
+/* Element Selector */
+h1,h3{
+    color: #b92b27;
+}
+
+/* ID Selector */
+#login{
+    background-color: white;
+}
+
+#signup{
+    background-color: #b92b27;
+    color: white;
+}
+
+/* Class Selector */
+.upvote{
+    background-color: green;
+    color: aliceblue;
+}
+
+/* Descendant Selector */
+.post a{
+    color: purple;
+    background-color: yellow;
+}
+nav ul li a{
+    color: hotpink;
+}
+
+/* Sibling Combinator */
+p + h3{
+    text-decoration: underline;
+}
+.upvote + button{
+    background-color: cornflowerblue;
+    color: darkblue;
+    border-radius: 10px;
+}
+
+/* Child Combinator */
+div > input{
+    background-color: darksalmon;
+}
+
+/* Attribute Selector */
+/* input[type]{
+    color: red;
+} */
+input[type="text"]{
+    color: green;
+}
+input[type="password"]{
+    color: red;
+}
+
+
+/* Pseudo Class :hover */
+button:hover{
+    color: black;
+    background-color: bisque;
+    font-weight: bold;
+    border-radius: 15px;
+}
+h3:hover{
+    text-decoration: wavy underline;
+}
+
+/* Pseudo Class :active */
+button:active{
+    color: red;
+    background-color: yellow;
+    font-weight:100;
+}
+p:active{
+    color: navy;
+    font-weight: bold;
+}
+
+/* Pseudo Class :checked */
+input[id="yes"]:checked + label{
+    color: green;
+    font-weight: bold;
+}
+input[id="no"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+input[type="checkbox"]:checked +label{
+    color: green;
+    font-weight: bold;
+}
+
+/* Pseudo Class :nth-of-type */
+div:nth-of-type(2n){
+    background-color: blanchedalmond;
+}

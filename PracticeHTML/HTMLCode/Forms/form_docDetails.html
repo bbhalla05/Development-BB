@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!-- Feedback Details -->
+    <form action="/submit">
+        
+        <div>
+            <Label for="username">Name:</Label>
+            <input type="text" id="username" name="username"/>
+        </div> <br>
+
+        <div>
+            Sex:
+            <input type="radio" id="male" name="sex"/>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="sex"/>
+            <label for="female">Female</label>
+            <input type="radio" id="others" name="sex"/>
+            <label for="others">Others</label>
+        </div> <br>
+
+        <div>
+            Country:
+            <select name="country">
+                <option value="">--Select an option--</option>
+                <option value="india">India</option>
+                <option value="nepal">Nepal</option>
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+            </select>
+        </div> <br>
+
+        <label>Message:</label>
+        <div>
+            <textarea name="message" rows="3" cols="25"></textarea>
+        </div> <br>
+
+        <div>
+            <input type="checkbox" id="subscribe" name="subscribe"/>
+            <label for="subscribe">Subscribe?</label>
+        </div> <br>
+
+        <button>Submit</button>
+    </form>
+</body>
+</html>

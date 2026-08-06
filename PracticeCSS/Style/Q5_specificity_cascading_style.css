@@ -1,0 +1,20 @@
+/* specificity & cascading */
+
+/* selector specificity (0,2,1) */
+div.greetDiv .greet{
+    color: blue;
+    font-weight: bold;
+}
+
+/* selector specificity (0,2,1) */
+/* Follow Cascading rule */
+.greetDiv p.greet{
+    color: green;
+    font-weight: bold;
+}
+
+/* selector specificity (0,2,0) */
+.greetDiv .greet{
+    color: red;
+    font-weight: bold;
+}

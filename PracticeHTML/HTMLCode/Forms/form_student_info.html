@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Info</title>
+</head>
+
+<body>
+    <form action="/submit">
+
+        <!-- name -->
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" placeholder="Enter your name" id="name" name="name" />
+        </div>
+
+        <!-- gender -->
+        <div>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="gender" name="gender">Female
+            <input type="radio" id="gender" name="gender">Male
+        </div>
+
+        <!-- D.O.B -->
+        <div>
+            <label for="dob">D.O.D:</label>
+            <input type="date" id="dob" name="dob" />
+        </div>
+
+        <!-- email -->
+        <div>
+            <label for="email">Email ID:</label>
+            <input type="email" placeholder="Enter email" id="email" name="email" />
+        </div>
+
+        <!-- phone -->
+        <div>
+            <label for="number">Phone NO:</label>
+            <input type="number" placeholder="Enter phone number" id="number" name="number" />
+        </div>
+
+        <!-- id -->
+        <div>
+            <label for="id">ID:</label>
+            <input type="text" placeholder="Enter your id" id="id" name="id" />
+        </div>
+
+        <!-- college name (select tag with id, name value, for attribute and option tag)-->
+        <div>
+            <label for="college-name">College:</label>
+            <select id="college-name" name="college">
+                <option value="">--please select a college name--</option>
+                <option value="jisce">JISCE</option>
+                <option value="gnit">GNIT</option>
+                <option value="nit">NIT</option>
+                <option value="jisu">JIS University</option>
+                <option value="surtech">SurTech</option>
+                <option value="asansol">Asansol College of Engineering</option>
+                <option value="techno">Techno College of Engineering</option>
+                <option value="iem">IEM</option>
+                <option value="uem">UEM</option>
+                <option value="st.thomas">St.Thomas</option>
+                <option value="kgec">KGEC</option>
+                <option value="adamas">Adamas</option>
+                <option value="ju">Jadavpur University</option>
+                <option value="fit">FIT</option>
+                <option value="none">None</option>
+            </select>
+        </div>
+
+        <!-- paper name (checkbox element with tpe, id, name) -->
+        <div>
+            <label for="paper">Select Paper:</label>
+            <div>
+                <input type="checkbox" id="paper1" name="paper" />
+                <label for="paper1">Networking</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper2" name="paper" />
+                <label for="paper2">Database Management System</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper3" name="paper" />
+                <label for="paper3">Object Oriented Programming System</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper4" name="paper" />
+                <label for="paper4">System Design</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper5" name="paper" />
+                <label for="paper5">SQL Database</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper6" name="paper" />
+                <label for="paper6">MongoDB Database</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper7" name="paper" />
+                <label for="paper7">Web Development</label>
+            </div>
+
+            <div>
+                <input type="checkbox" id="paper8" name="paper" />
+                <label for="paper8">DSA in JAVA</label>
+            </div>
+        </div>
+
+        <!-- submit & reset button -->
+        <button type="submit">Submit</button>
+        <button type="reset">Clear All</button>
+
+    </form>
+
+</body>
+
+</html>

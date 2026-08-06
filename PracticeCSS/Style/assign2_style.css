@@ -1,0 +1,53 @@
+/* part-A Selector*/
+
+/* id selector */
+#mainTopic{
+    color: blue;
+}
+
+/* universal selector */
+*{
+    text-align: center;
+}
+
+/* class selector */
+.headings{
+    font-family: "Georgia";
+}
+
+.para{
+    color: white;
+    background-color: cornflowerblue;
+}
+
+/* element selector */
+button{
+    color: azure;
+    background-color: purple;
+}
+
+
+/* part-B  Pseudo class & elements*/
+
+/* button element pseudo class */
+button:hover{
+    color: blue;
+    background-color: yellow;
+    border-radius: 10px;
+}
+
+/* paragraph element pseudo class */
+p:nth-of-type(2n+1){
+    color: yellow;
+}
+
+/* first-letter pseudo element */
+h1::first-letter{
+    color: red;
+}
+
+/* checked pseudo class */
+input[type="checkbox"]:checked +label{
+    color: darkgreen;
+    font-weight: bold;
+}

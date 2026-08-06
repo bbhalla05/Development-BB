@@ -1,0 +1,19 @@
+#alpha{
+    height: 100px;
+    width: 100px;
+    border:2px solid black;
+    text-align: center;
+    background-color: greenyellow;
+    color:rgba(213, 14, 14, 0.8);
+    opacity: 1;
+}
+
+#opacity{
+    height: 100px;
+    width: 100px;
+    border:2px solid black;
+    text-align: center;
+    background-color: greenyellow;
+    color:rgba(213, 14, 14, 0.8);
+    opacity: 0.3;
+}

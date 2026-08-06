@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>select-label-input-textarea</title>
+</head>
+
+<body>
+
+    <!-- select tag in form -->
+    <hr>
+    <form action="/select">
+        <div>
+            <label for="pet-select">Choose a pet:</label>
+            <select name="pets" id="pet-select">
+                <option value="">--Please choose an option--</option>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+                <option value="hamster">Hamster</option>
+                <option value="parrot">Parrot</option>
+                <option value="spider">Spider</option>
+                <option value="goldfish">Goldfish</option>
+            </select>
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+
+
+    <!-- label tag with use of 'for' (i.e link with 'id' in input tag) in form -->
+    <!-- input tag with use of- 'type, placeholder, id, name' in form -->
+    <hr>
+    <form action="/action">
+        <div>
+            <label for="Username">Username: </label>
+            <input type="text" placeholder="Enter name" id="Username" name="username">
+        </div>
+
+        <div>
+            <label for="pass">Password: </label>
+            <input type="password" placeholder="Enter password" id="pass" name="password">
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+
+
+    <!-- textarea tag in form -->
+    <hr>
+    <form action="/submit">
+
+        <div>
+            <label for="feedback">Please provide your valuable feedback:</label>
+            <textarea id="feedback" placeholder="Provide your feedback" name="feedback"></textarea>
+        </div>
+
+        <div>
+            <label for="comment">Comment:</label>
+            <textarea id="comment" placeholder="Comment here!" name="comment" rows="10" cols="50"></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+
+</body>
+
+</html>

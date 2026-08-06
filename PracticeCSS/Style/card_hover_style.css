@@ -1,0 +1,58 @@
+/* card style */
+.card {
+    width: 200px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 5px;
+    /* border: 2px solid black; */
+    display: inline-block;
+    box-shadow: 2px 4px 8px green;
+    transition: 1s;
+
+}
+
+/* image style */
+img {
+    width: 100%;
+    border-radius: 5px 5px 0 0;
+}
+
+/* card hover */
+.card:hover {
+    box-shadow: 4px 8px 10px goldenrod;
+}
+
+/* Description style */
+.desc {
+    padding: 0 2px 0 2px;
+}
+
+/* Description heading style */
+.desc h3 {
+    border-radius: 10px;
+    margin-right: 2px;
+    transition: margin-right 2s ease-in 0.2s;
+    background-color: greenyellow;
+}
+
+/* Description heading hover */
+.desc h3:hover {
+    margin-right: 50px;
+    background-color: yellow;
+    color: red;
+}
+
+/* Description paragraph style */
+.desc p {
+    background-color: greenyellow;
+    border-radius: 10px;
+    margin-right: 2px;
+    transition: margin-right 2s steps(3, end) 0.2s;
+}
+
+/* Description paragraph hover */
+.desc p:hover {
+    margin-right: 50px;
+    background-color: yellow;
+    color: red;
+}
